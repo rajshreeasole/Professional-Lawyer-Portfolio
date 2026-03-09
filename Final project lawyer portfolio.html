@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Navbar with Collapse</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+        .containerA {
+            position: relative;
+            height: auto;
+            width: 100%;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px;
+            background-color: aliceblue;
+            z-index: 1000; /* Ensures navbar stays on top */
+            height: 100px;
+           
+        }
+        .nav{
+            position: absolute;
+            left:46%;
+            font-size: 13px;
+            top:12px;
+            
+          
+        }
+        .navbar-brand {
+            text-align: center;
+            margin-left: 390px;
+            font-size: 24px;
+            color: black;
+        }
+        #logo1{
+            position: absolute;
+           margin-left: 270px;
+           font-size: medium;
+        }
+
+        .nav-item {
+            margin-top: 0px;
+            padding: 10px;
+            
+            
+        }
+
+        
+        body {
+            padding-top: 100px;
+        }
+        .content-container{
+          
+           
+            min-height: 100vh; /* Full viewport height */
+        
+    background-image: url('first.avif'); /* Background image */
+    background-attachment: fixed; /* Parallax scrolling effect */
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow-y: auto; /* Ensures scrolling */
+    display: flex;
+    flex-direction: column; /* Keeps items in a vertical layout */
+    filter: brightness(80%);
+    margin-left: 0;
+    width: cover;  
+ 
+        }
+        .social-navbar {
+            position: fixed;
+            top: 50%;
+            left: 0;
+            margin-left: 0;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.1);
+            padding: 10px;
+            border-radius: 0 10px 10px 0;
+            z-index: 9999;
+        }
+        .social-navbar a {
+            text-decoration: none;
+            font-size: 32px;
+            padding: 0px ;
+            width: 10px;
+            display: flex;
+            margin-left: 0;
+           
+            transition: 0.3s;
+            border-radius: 0px;
+        }
+        .social-navbar a i {
+            transition: 0.3s;
+        }
+        .social-navbar a:nth-child(1) i { color: white;background-color: #E4405F; } /* Instagram Color */
+        .social-navbar a:nth-child(2) i { color: whitesmoke;background-color:#0077B5 ; } /* LinkedIn Color */
+        .social-navbar a:nth-child(3) i { color: whitesmoke;background-color: #1877F2; } /* Facebook Color */
+        .social-navbar a:nth-child(4) i { color: whitesmoke;background-color: #1DA1F2; } /* Twitter Color */
+        .border1 {
+    position: relative;
+    border: 2px solid blue; /* Keeps the blue border */
+    height: 730px;
+    width: 400px;
+    top: 0px;
+    margin-left: 300px;
+    
+    background-color:rgba(37, 37, 156, 0.6); /* Light transparent blue */
+    color: black; /* Dark text */
+    font-weight: bold; /* Make text more visible */
+
+    
+     /* Adds space at the top */
+
+
+}
+
+.text1{
+    margin-top: 40px;
+    font-size: 40px;
+    color:white;
+    text-align: center;
+
+}
+.text2{
+    padding-top: 27px;
+    font-size: 23px;
+    text-align: center;
+    color: azure;
+    text-decoration: underline;
+}
+#l1{
+    margin-top: 20px;
+    color:white;
+    text-align: center;
+    font-size: 19px;
+    text-decoration: none;
+    list-style-type: none;
+}
+.text3{
+    padding-top: 27px;
+    font-size: 23px;
+    text-align: center;
+    color: azure;
+    text-decoration: underline;
+}
+#l2{
+    margin-top: 20px;
+    color:white;
+    text-align: center;
+    font-size: 19px;
+    text-decoration: none;
+    list-style-type: none;
+}
+.text4{
+    padding-top: 27px;
+    font-size: 23px;
+    text-align: center;
+    color: azure;
+    text-decoration: underline;
+}
+#l3{
+    margin-top: 20px;
+    color:white;
+    text-align: center;
+    font-size: 19px;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+
+
+        
+        
+.container2{
+    position: absolute;
+    width: 100%;
+    height: auto;
+}
+.border2{
+    position: absolute;
+margin-top: 16px;
+    border:2px solid transparent ;
+   height: 550px;
+   width: 600px;
+   background-color:#dde9ed;
+
+}
+  .text5{
+    position: absolute;
+    color:darkblue;
+    font-size: 40px;
+    left:44%;
+    top:100px;
+  }    
+  .border3{
+    position: absolute;
+    border:2px solid transparent;
+   height: 550px;
+   width: 350px;
+   
+   left:42%;
+   top:18px;
+
+}
+  .text6{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:100px;
+    
+  }   
+  .list1{
+    list-style-type: square ;
+    
+  } 
+  .p1{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:60px;
+    color:darkblue;
+  }
+  .text7{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:240px;
+    
+  }   
+  .list2{
+    list-style-type: square ;
+    
+  } 
+  .p2{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:60px;
+    color:darkblue;
+    
+  }
+  .text8{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:150px;
+    
+  }   
+  .list3{
+    list-style-type: square ;
+    
+  } 
+  .p3{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:90px;
+    color:darkblue;
+    
+  }
+
+
+
+
+  .border4{
+    position: absolute;
+    border:2px solid transparent ;
+   height: 550px;
+   width: 350px;
+   
+   left:92%;
+   top:0px;
+
+}
+  .text9{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:100px;
+    
+  }   
+  .list4{
+    list-style-type: square ;
+    
+  } 
+  .p4{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:60px;
+    color:darkblue;
+  }
+  .text10{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:240px;
+    
+  }   
+  .list5{
+    list-style-type: square ;
+    
+  } 
+  .p5{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:60px;
+    color:darkblue;
+    
+  }
+  .text11{
+    position: absolute;
+    color:black;
+    font-size: 20px;
+    left:0%;
+    top:150px;
+    
+  }   
+  .list6{
+    list-style-type: square ;
+    
+  } 
+  .p6{
+    position: absolute;
+    font-size: 14px;
+    left:40px;
+    top:90px;
+    color:darkblue;
+  }
+  .container4{
+    position: absolute;
+    height: 770px;
+  background-size: cover;
+    background-color:#dde9ed ;
+    top:580px;
+   left:0px;
+   width: 100%;
+    border:2px solid transparent;
+  }
+ .t1{
+    position: absolute;
+    font-size: 54px;
+    left:36%;
+    color: black;
+    top:40px;
+ }
+ .img1{
+    position: absolute;
+    top:180px;
+    left: 38%;
+ }
+ .t2{
+    position: absolute;
+    font-size: 29px;
+    left:42%;
+    color: black;
+    top:547px;
+ }
+ .t3{
+    position: absolute;
+    font-size: 22px;
+    left:47%;
+    color: grey;
+    top:595px;
+ }
+ hr {
+    background-color: grey; /* Dark color */
+    height: 1px; /* Thickness */
+    border: none; /* Remove default border */
+}
+.t4{
+    position: absolute;
+    font-size: 20px;
+    left:42%;
+    color: black;
+    top:665px;
+ }
+ .t5{
+    position: absolute;
+    font-size: 20px;
+    left:42%;
+    color: black;
+    top:695px;
+ }
+ .container5{
+    position: absolute;
+    width: 100%;
+    height: 700px;
+    background-color: white;
+    border: 2px solid transparent;
+    margin-top: 350px;
+ }
+ .b1{
+    position: absolute;
+    font-size: 60px;
+    color: darkblue;
+    left: 43%;
+    margin-top: 30px;
+ }
+.borderb1{
+    border:1px solid grey;
+    height: 500px;
+    width: 1299px;
+    margin-top: 170px;
+    margin-left: 100px
+}
+.b2{
+    position: absolute;
+    font-size: 30px;
+    color: black;
+    left: 43%;
+    margin-top: 290px;
+ }
+ .b3{
+    position: absolute;
+    font-size: 20px;
+    color: black;
+    left: 37%;
+    margin-top: 340px;
+ }
+ .container6{
+    position: absolute;
+    width: 100%;
+    height: 450px;
+    background-color: #023578;
+    border: 2px solid black;
+    margin-top: 1032px;
+ }
+ .v1{
+    position: absolute;
+    font-size: 60px;
+    color: white;
+    left: 39%;
+    margin-top: 70px;
+ }
+ .v2{
+    position: absolute;
+    font-size: 17px;
+    color: white;
+    left: 5%;
+    margin-left: 200px;
+    margin-right: 280px;
+    margin-top: 200px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+ }
+ .v3{
+    position: absolute;
+    font-size: 17px;
+    color: white;
+    left: 5%;
+    margin-left: 300px;
+    margin-right: 360px;
+    margin-top: 330px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+ }
+ .v4{
+    position: absolute;
+    font-size: 17px;
+    color: white;
+    left: 5%;
+    margin-left: 330px;
+    margin-right: 360px;
+    margin-top: 370px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+ }
+ .container7{
+  position: absolute;
+
+width: 100%;
+height: 600px;
+margin-top: 1500px;
+  background-image: url('7img.avif');
+   background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 800px; 
+
+
+  
+ }
+ .container8{
+  position: absolute;
+  background-color: white;
+  height: 20px;
+  width: 100%;
+  margin-top: 2130px;
+}
+
+ .container9{
+  position: absolute;
+  margin-top: 10px;
+  width: 100%;
+height: 800px;
+top:3130px;
+background-image: url('last.avif');
+   background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 800px; 
+
+ }
+ .borderr1{
+  position: absolute;
+  font-size: 40px;
+  border:1px solid transparent;
+  height: 670px;
+  width: 560px;
+  background-color:rgba(59, 59, 123, 0.4);
+ }
+ .r2{
+  position: absolute;
+  font-size: 37px;
+  color: white;
+  left:90%;
+  top:100px;
+ }
+ .r3{
+  position: absolute;
+  font-size: 50px;
+  color: white;
+  left:19%;
+  top:160px;
+ }
+ .r4{
+  position: absolute;
+  font-size: 25px;
+  color: white;
+  left:60%;
+  top:100px;
+ }
+ .borderLast{
+  position: absolute;
+  border:1px solid transparent;
+  height: 510px;
+  width: 600px;
+  left:56%;
+  top:150px;
+ }
+ .bl1{
+  position: absolute;
+  font-size: 16px;
+  color: aliceblue;
+  left:2px;
+ }
+ .bl2{
+  position: absolute;
+  font-size: 16px;
+  color: aliceblue;
+  left:2px;
+  top:27px;
+ }
+ .bl3{
+  position: absolute;
+  font-size: 20px;
+  color: aliceblue;
+  left:2px;
+  top:50px;
+ }
+ .bl4{
+  position: absolute;
+  font-size: 20px;
+  color: aliceblue;
+  left:2px;
+  top:80px;
+ }
+ .bl5{
+  position: absolute;
+  font-size: 19px;
+  color: aliceblue;
+  left:2px;
+  top:120px;
+ }
+ .bl6{
+  position: absolute;
+  font-size: 18px;
+  color: aliceblue;
+  left:2px;
+  top:160px;
+ }
+ .f1{
+  position: absolute;
+  top:190px;
+  width: 270px;
+    
+ }
+ .f1:hover{
+  border-color: green;
+ }
+ .f1:active{
+  border-color: green;
+ }
+ .bl7{
+  position: absolute;
+  font-size: 18px;
+  color: aliceblue;
+  left:2px;
+  top:230px;
+ }
+ .f2{
+  position: absolute;
+  top:260px;
+  width: 270px;
+ }
+ .bl8{
+  position: absolute;
+  font-size: 18px;
+  color: aliceblue;
+  left:2px;
+  top:300px;
+ }
+ .f3{
+  position: absolute;
+  top:330px;
+  width: 270px;
+ }
+ .bl9{
+  position: absolute;
+  font-size: 18px;
+  color: aliceblue;
+  left:2px;
+  top:380px;
+ }
+ .f4{
+  position: absolute;
+  top:410px;
+  width: 270px;
+ }
+ .bl10{
+  position: absolute;
+  font-size: 18px;
+  color: aliceblue;
+  left:290px;
+  top:150px;
+ }
+ .f5{
+  position: absolute;
+  top:190px;
+  width: 310px;
+  left: 290px;
+  height:250px ;
+ }
+ .f6{
+  position: absolute;
+  width: 600px;
+  color: white;
+  top:470px;
+  background-color: #023578;
+  height: 40px;
+ }
+ .container10{
+    position: absolute;
+    width: 100%;
+    height: 90px;
+    background-color: #023578;
+    border: 2px solid black;
+    margin-top: 2932px;
+ }
+ .h0{
+  position: absolute;
+  font-size: 30px;
+  color:white;
+  background-color: transparent;
+  left:50%;
+ }
+ .h11{
+  position: absolute;
+  font-size: 20px;
+  text-align: center;
+  color: white;
+  top:50px;
+  left:48%;
+ }
+ .container11{
+  position: absolute;
+  height: 20px;
+  width: 100%;
+  margin-top: 3072px;
+ }
+ .h12{
+  position:absolute ;
+  font-size: 16px;
+  color: darkblue;
+  margin-top: 3050px;
+  left: 20%;
+ }
+ .z1{
+  position: absolute;
+ top:4040px;
+  left: 70%;
+ }
+ .z2{
+  position: absolute;
+ top:4040px;
+  left: 72%;
+ }
+ /* imp container */
+ 
+ .section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+            padding:  0px;
+            
+            
+            
+            color: white;
+            border-radius: 0px;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+  
+    <div id="page1"></div>
+    <div class=" containerA">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+               
+            <a class="navbar-brand" id="logo1" href="#"><img src="logo2_edited.avif"></a>
+          
+            <a class="navbar-brand" href="#"><i>Law Office of <br>Zoting's</i></a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="nav navbar-nav d-flex justify-content-center ms-auto  ">
+                    <li class="nav-item"><a class="nav-link" href="#page1" style="color: black;">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#page2" style="color: black;">PRACTICE AREAS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#page3" style="color: black;">OUR VISION</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#page4" style="color: black;">ATTORNEYS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#page5" style="color: black;">CONTACT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html" style="color: black;">BLOG</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <div class=" section social-navbar">
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+       
+    </div>
+    
+        <div class="  content-container">
+            
+            <div class=" section border1">
+                <div class="text1">Law Office of Zoting's</div>
+                
+                    <div  class="text2">Solutions:</div>
+                     <ul class="list-group" id="l1">
+                    <li class="list-item">Court Cases</li>
+                    <li class="list-item">Legal Mediation</li>
+                    <li class="list-item">Arbitration Matters</li>
+                     </ul>
+
+                  
+
+
+                    <div  class="text3">Legal Care:</div>
+                    <ul class="list-group" id="l2">
+                    <li class="list-item">Lawyers</li>
+                    <li class="list-item">Mediators</li>
+                     <li class="list-item">Arbitrators</li>
+                    </ul>
+                
+                    <div  class="text4">Specialization:</div>
+
+                    <ul class="list-group" id="l3">
+                    <li class="list-group">Property Dispute,Criminal Cases & Consumer Case<div id="page2"></div></li>
+                    </ul>
+                   
+                   
+                </div>
+            </div>
+           
+        </div>
+        <!-- <div id="page2"></div> -->
+        <div class="  container2">
+            <div style="height:1000px;background-color:white;font-size:36px">
+                <div class="section border2">
+                    <div class="text5">
+                        <b>PRACTICE</b><br>
+                        AREAS</div>
+                </div>
+                
+            </div>
+<!-- page3 start -->
+
+            <div class=" section container4" >
+                <div id="page4"></div>
+                <div class="t1">OUR ATTORNEYS</div>
+                <img src="p1.avif" class="img1" height="350px" width="340px" >
+                <div class="t2">Adv Sachin Zoting</div>
+                <div class="t3">Founder</div>
+                
+                <hr style="margin-top: 640px;width: 260px;margin-left: 630px;" >
+                <!-- horizontal line -->
+                </hr>
+                <div class="t4"> <b style="color: darkblue;">Cell No.:</b>  +91 94227 84400</div>
+                <div class="t5"> <b style="color: darkblue;">Email:</b>   lawoffice@zoting.in</div>
+            </div>
+            <!--page 4 blog start  -->
+            <div class=" section container5">
+                <div class="b1">Blogs</div>
+                <div class="borderb1">
+                   <div class="b2">Check back soon</div>
+                   <div class="b3">Once posts are published, you’ll see them here.<div id="page3"></div></div>
+                  
+                </div>
+               
+            </div>
+            
+            <!-- end -->
+
+            <!-- vision page 5  start -->
+            
+             <div class=" section container6">
+                
+                <div class="v1">Our Vision</div>
+               
+                <div class="v2">At Law office of Zoting's, our lawyers provide clear answers to your questions and help you 
+                    understand all of your available options. Our clients are always our priority—with our personable and attentive
+                     approach, we make sure that you are involved and understand every step of the legal process. Whether you are dealing
+                      with a business transaction , Court Proceeding, Arbitration, Legal Mediation  or Settlement Negotiation, our Coquitlam
+                       law firm is always here for you always.</div>
+                      
+                       <div class="v3">Our Team of Expert in Legal Mediation strike out the balance between the interest of client & the Law.</div>
+                       <div class="v4">we ensure speedy resolution of dispute from the Impartial, experienced & reputed Arbitrator.  </div>
+             </div>
+            
+             <!-- page 6 start -->
+              <div class="  container7">
+                
+              </div>
+
+              <!-- end -->
+             
+               <div class=" container8"></div>
+<!-- page 7 start -->
+              <div class="  container9">
+               <div class=" borderr1">
+                <div id="page5"></div>
+                <div class="r2">CONTACT</div>
+               
+                
+                <img src="map.png" height="400px" width="440px" style="margin-top: 260px;margin-left: 80px;">
+               </div>
+               <div class="r3">Law Office of Zoting's</div>
+               <div class="r4">OUR ADDRESS</div>
+               <div class=" borderLast">
+                <div class="bl1"> S-2, 2nd floor, Amiket Complex, Krida Square,</div>
+                <div class="bl2">Near Medical Square, Nagpur, Maharashtra - 440024</div>
+                <div class="bl3"><b>Email:</b> lawoffice@zoting.in</div>
+                <div class="bl4"><b>Cell No:</b>  +91 94227 84400</div>
+                <div class="bl5">Get in touch with us:</div>
+                <div class="bl6">Name*</div>
+                <input class="f1" type="text">
+                <div class="bl7">Cell No.*</div>
+                <input class="f2" type="text">
+                 <div class="bl8">Email Id*</div>
+                <input class="f3" type="text">
+                 <div class="bl9">Subject*</div>
+                <input class="f4" type="text"> 
+                <div class="bl10">Message*</div>
+                <textarea class="f5" type="text"></textarea>
+                <button class="f6">Submit</button>
+               </div>
+              </div>
+              <!-- end -->
+               <!-- last page means container remain -->
+
+               <div class=" container10">
+                <button class="h0" onclick="window.location='Final project lawyer portfolio.html'" style="background-color: transparent;" >^</button>
+                <div class="h11">Back to top</div>
+               </div>
+
+               <!-- last container -->
+                <div class=" container11">
+               
+                </div>
+                <div class="h12">© 2023 by Zoting Advocates</div>
+                <img src="twitter.png" class="z1" height="30px" width="30px">
+                <img src="linkedin.png" class="z2" height="30px" width="30px">
+
+<!--  -->
+<!-- page 2  2borders -->
+
+            <div class=" border3">
+                <div class="text6">
+                   <ul class="list1">
+                    <li>Property Related Disputes</li>
+                   </ul>
+                   <div class="p1">I'm a paragraph.Click here to add your own text and edit me.It's easy.</div>
+            </div>
+            <div class="text7">
+                <ul class="list2">
+                 <li>Criminal Cases Records   </li>
+                </ul>
+                <div class="p2">I'm a paragraph.Click here to add your own text and edit me.It's easy.<div>
+         </div>
+        </div>
+        <div class="text8">
+            <ul class="list3">
+             <li>Labour and Industrial Cases</li>
+            </ul>
+            <div class="p3">I'm a paragraph.Click here to add your own text and edit me.It's easy.</div>
+     </div>
+        </div>
+        <div class=" border4">
+            <div class="text9">
+               <ul class="list4">
+                <li>Consumer Cases Records</li>
+               </ul>
+               <div class="p4">I'm a paragraph.Click here to add your own text and edit me.It's easy.</div>
+
+        </div>
+        <div class="text10">
+            <ul class="list5">
+             <li>Family Disputes Records </li>
+            </ul>
+            <div class="p5">I'm a paragraph.Click here to add your own text and edit me.It's easy.<div>
+     </div>
+    </div>
+    <div class="text11">
+        <ul class="list6">
+         <li>Arbitration & Mediation Records </li>
+        </ul>
+        <div class="p6">I'm a paragraph.Click here to add your own text and edit me.It's easy.</div>
+ </div>
+    </div>
+   
+  <!-- end page 2 border -->
+        </div>
+</body>
+<!-- this is used bcz it load each and every page just afte the loading of previous page means first it will load the first page then scond and then third  -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        let sections = document.querySelectorAll(".section"); // Updated to target .section instead of .container
+        let delay = 1000; // Initial delay before transition starts
+        
+        sections.forEach((section, index) => {
+            setTimeout(() => {
+                section.classList.add("show");
+            }, delay + index * 1000); // Each section appears 2 seconds apart
+        }); 
+        
+    });
+</script>
+</html>

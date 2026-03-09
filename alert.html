@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Navbar with Collapse</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <style>
+            body{
+                background-color:#023578 ;
+            }
+            .containeralert{
+                position: relative;
+                
+                 width: 100%;
+                 height: auto;
+            }
+            .borderalert{
+                position: absolute;
+                border:2px solid white;
+                height: 500px;
+                width:560px;
+                top:130px;
+                left:30%;
+                background-color: #e8d7c1;
+            }
+            .alert1{
+                position: absolute;
+                font-size: 40px;
+                color:black;
+                top:10px;
+                left:26%;
+            }
+            .alert2{
+                position: absolute;
+                font-size: 16px;
+                color:black;
+                top:90px;
+                left:7%;
+                text-align: left;
+                padding-left: 20px;
+                padding-right: 60px;
+            }
+            .alert3{
+                position: absolute;
+                font-size: 16px;
+                color:black;
+                top:240px;
+                left:7%;
+                text-align: left;
+                padding-left: 20px;
+                padding-right: 60px;
+            }
+            .alertbtn{
+    position: absolute;
+    font-size: 32px;
+    color:white;
+    background-color: black;
+    left: 41%;
+    top:430px;
+ }
+ .section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+            padding:  0px;
+            color: white;
+            border-radius: 0px;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+            </style>
+            </head>
+            <body>
+            <div class="section containeralert">
+                <div class=" borderalert">
+                 <div class="alert1"><b>DISCLAIMER</b></div>
+                 <div class="alert2">As per the rules of the Bar Council of India, law firms are not permitted 
+                    to solicit work and advertise.  By clicking the "Agree" button and accessing this website the user
+                     fully accepts that you are seeing information of your own accord and volition and that no form of 
+                     solicitation has taken place by the Firm or its members.</div>
+                
+                <div class="alert3">The information provided under this website is solely available at your request for
+                     information purposes only.  It should not be interpreted as soliciting or advertisement.  The firm is
+                      not liable for any consequence of any action taken by the user relying on material/information provided 
+                      under this website.  In cases where the user has any legal issues, he/she in all cases must seek independent legal advice.</div>
+                      <button class="alertbtn" onclick="window.location='Final project lawyer portfolio.html'">Agree</button>
+                    </div>
+            </div>
+            </body>
+            <script>
+                document.addEventListener("DOMContentLoaded", function () {
+                    let sections = document.querySelectorAll(".section"); // Updated to target .section instead of .container
+                    let delay = 1000; // Initial delay before transition starts
+                    sections.forEach((section, index) => {
+                        setTimeout(() => {
+                            section.classList.add("show");
+                        }, delay + index * 1000); // Each section appears 1 seconds apart 
+                    }); 
+                });
+            </script>
+</html>

@@ -1,0 +1,272 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Navbar with Collapse</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <style>
+.containerA {
+            position: relative;
+            height: auto;
+            width: 100%;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px;
+            
+            z-index: 1000; /* Ensures navbar stays on top */
+            height: 100px;
+           
+        }
+        .nav{
+            position: absolute;
+            left:46%;
+            font-size: 13px;
+            top:12px;
+            
+          
+        }
+        .navbar-brand {
+            text-align: center;
+            margin-left: 390px;
+            font-size: 24px;
+            color: black;
+        }
+        #logo1{
+            position: absolute;
+           margin-left: 270px;
+           font-size: medium;
+        }
+
+        .nav-item {
+            margin-top: 0px;
+            padding: 10px;
+            
+            
+        }
+
+        
+        body {
+            padding-top: 100px;
+        }
+        .content-container{
+          
+           
+            min-height: 100vh; /* Full viewport height */
+        
+    background-image: url('first.avif'); /* Background image */
+    background-attachment: fixed; /* Parallax scrolling effect */
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow-y: auto; /* Ensures scrolling */
+    display: flex;
+    flex-direction: column; /* Keeps items in a vertical layout */
+    filter: brightness(80%);
+    margin-left: 0;
+    width: cover;  
+ 
+        }
+        .social-navbar {
+            position: fixed;
+            top: 40%;
+            left: 0;
+            margin-left: 0;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.1);
+            padding: 10px;
+            border-radius: 0 10px 10px 0;
+            z-index: 9999;
+        }
+        .social-navbar a {
+            text-decoration: none;
+            font-size: 32px;
+            padding: 0px ;
+            width: 10px;
+            display: flex;
+            margin-left: 0;
+           
+            transition: 0.3s;
+            border-radius: 0px;
+        }
+        .social-navbar a i {
+            transition: 0.3s;
+        }
+        .social-navbar a:nth-child(1) i { color: white;background-color: #E4405F; } /* Instagram Color */
+        .social-navbar a:nth-child(2) i { color: whitesmoke;background-color:#0077B5 ; } /* LinkedIn Color */
+        .social-navbar a:nth-child(3) i { color: whitesmoke;background-color: #1877F2; } /* Facebook Color */
+        .social-navbar a:nth-child(4) i { color: whitesmoke;background-color: #1DA1F2; } /* Twitter Color */
+        .border1 {
+    position: relative;
+    border: 2px solid blue; /* Keeps the blue border */
+    height: 730px;
+    width: 400px;
+    top: 0px;
+    margin-left: 300px;
+    
+    background-color:rgba(37, 37, 156, 0.6); /* Light transparent blue */
+    color: black; /* Dark text */
+    font-weight: bold; /* Make text more visible */
+
+    
+     /* Adds space at the top */
+
+
+}
+.container5{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    background-color: white;
+    border: 2px solid transparent;
+    margin-top: 0px;
+ }
+
+.borderb1{
+    border:1px solid grey;
+    height: 400px;
+    width: 960px;
+    margin-top: 150px;
+    margin-left: 299px
+}
+.b2{
+    position: absolute;
+    font-size: 30px;
+    color: black;
+    left: 43%;
+    margin-top: 150px;
+ }
+ .b3{
+    position: absolute;
+    font-size: 20px;
+    color: black;
+    left: 37%;
+    margin-top: 210px;
+ }
+ .h12{
+  position:absolute ;
+  font-size: 16px;
+  color: darkblue;
+  margin-top: 30px;
+  left: 20%;
+ }
+ .z1{
+  position: absolute;
+ top:570px;
+  left: 71%;
+ }
+ .z2{
+  position: absolute;
+ top:570px;
+  left: 73%;
+ }
+ .blog1{
+    position: absolute;
+    font-size: 20px;
+    top:90px;
+    left: 310px;
+ }
+ .blogbtn{
+    position: absolute;
+    font-size: 17px;
+    color:darkblue;
+    border-color: darkblue;
+    background-color: transparent;
+    left: 72%;
+    top:90px;
+ }
+ .section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+            padding:  0px;
+            
+            
+            
+            color: white;
+            border-radius: 0px;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        </style>
+    </head>
+<body>
+<div id="page1"></div>
+<div class=" containerA">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+           
+        <a class="navbar-brand" id="logo1" href="#"><img src="logo2_edited.avif"></a>
+        <a class="navbar-brand" href="#"><i>Law Office of <br>Zoting's</i></a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapsible Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="nav navbar-nav d-flex justify-content-center ms-auto  ">
+                <li class="nav-item"><a class="nav-link" href="" style="color: black;">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="Final project lawyer portfolio.html" style="color: black;">PRACTICE AREAS</a></li>
+                <li class="nav-item"><a class="nav-link" href="Final project lawyer portfolio.html" style="color: black;">OUR VISION</a></li>
+                <li class="nav-item"><a class="nav-link" href="Final project lawyer portfolio.html" style="color: black;">ATTORNEYS</a></li>
+                <li class="nav-item"><a class="nav-link" href="Final project lawyer portfolio.html" style="color: black;">CONTACT</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" style="color: black;">BLOG</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    
+    <div class=" section social-navbar">
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+   
+</div>
+ <!--page 4 blog start  -->
+ <div class="  container5">
+    <div class="blog1">All Posts</div>
+    <button class="blogbtn" onclick="window.location='sign in log out.html'">Log in / Sign up</button>
+    <div class="borderb1">
+       <div class="b2">Check back soon</div>
+       <div class="b3">Once posts are published, you’ll see them here.<div id="page3"></div></div>
+      
+    </div>
+    <div class="h12">© 2023 by Zoting Advocates</div>
+    <img src="twitter.png" class="z1" height="30px" width="30px">
+    <img src="linkedin.png" class="z2" height="30px" width="30px">
+</div>
+
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        let sections = document.querySelectorAll(".section"); // Updated to target .section instead of .container
+        let delay = 1000; // Initial delay before transition starts
+        
+        sections.forEach((section, index) => {
+            setTimeout(() => {
+                section.classList.add("show");
+            }, delay + index * 1000); // Each section appears 2 seconds apart
+        }); 
+        
+    });
+</script>
+</html>
