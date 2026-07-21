@@ -1,4 +1,4 @@
-# ⚖️ Lawyer Personal Portfolio Website
+# ⚖️ Lawyer Personal Portfolio Website.
 
 This project is a **customized personal portfolio website for a lawyer**, developed based on specific requirements provided by the client. The main goal of this project is to create a professional online presence where the lawyer can showcase their legal services, experience, achievements, and provide an easy way for potential clients to connect.
 
